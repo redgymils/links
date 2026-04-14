@@ -1,3 +1,3 @@
 # My Logs Portal Bridge
 
-[Access Five9Logs Here](https://five9logs.netlify.app)
+[Access Here](https://aaishift.netlify.app)
